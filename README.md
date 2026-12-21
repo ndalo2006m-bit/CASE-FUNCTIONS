@@ -45,10 +45,37 @@ The exercises apply CASE statements across ten different scenarios:
 9. **Class Size Classification:** Categorising classes according to student enrolment numbers.
 10. **Payment Discount Eligibility:** Applying multiple conditions to determine whether transactions qualify for discounts.
 
-## Tools and Technologies
+## Tools and Technologies Used
 
-- SQL
-- Databricks
+| Tool | Purpose |
+|---|---|
+| SQL | Creating tables, inserting data and performing conditional analysis |
+| Databricks | Writing and executing SQL queries and viewing results |
+| GitHub | Storing and documenting the project |
+
+## Exercises and Findings
+
+| Exercise | Task | Findings |
+|---|---|---|
+| 1. Products | Categorise product prices | 1 expensive, 2 mid-range and 2 budget products. |
+| 2. Orders | Classify order values | 1 high-value, 2 medium-value and 2 low-value orders. |
+| 3. Employees | Classify employees by department and salary | 1 Senior IT, 1 Experienced HR and 3 Staff. |
+| 4. Students | Assign grades based on scores | Each grade from A to F was represented once. |
+| 5. Deliveries | Evaluate delivery performance | 3 late, 1 fast and 1 on-time delivery. |
+| 6. Tickets | Categorise support ticket priorities | 1 high, 2 medium and 2 low-priority tickets. |
+| 7. Attendance | Calculate attendance percentages | 3 excellent and 2 requiring improvement. |
+| 8. Inventory | Determine stock availability | 1 out of stock, 2 low stock and 2 in stock. |
+| 9. Classes | Categorise class sizes | 2 large, 2 medium and 1 small class. |
+| 10. Payments | Determine discount eligibility | 2 eligible and 3 not eligible. |
+
+## Key Insights
+
+- 60% of sample deliveries were late.
+- Three products had low or unavailable stock.
+- Three students achieved excellent attendance.
+- Two cash payments qualified for a discount.
+- CASE expressions helped translate business rules into meaningful categories.
+
 
 ## Conclusion
 
